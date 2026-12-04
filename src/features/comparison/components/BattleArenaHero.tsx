@@ -265,7 +265,6 @@ export function BattleArenaHero({
         pb: { xs: 9.5, sm: 13, md: 17 },
       }}
     >
-      {/* 50/50 vertical split background fading down into page dark navy */}
       <Box
         aria-hidden="true"
         sx={{
@@ -293,7 +292,6 @@ export function BattleArenaHero({
         />
       </Box>
 
-      {/* Upward-pointing dark navy center triangle from revisi3 */}
       <Box
         aria-hidden="true"
         sx={{
@@ -310,7 +308,6 @@ export function BattleArenaHero({
         }}
       />
 
-      {/* Decorative outer vertical black segmented borders */}
       <SideAccentLine side="left" />
       <SideAccentLine side="right" />
 
@@ -339,8 +336,6 @@ export function BattleArenaHero({
           isLoser={leftLoser}
         />
         <FighterTypeBadges side="left" pokemon={leftPokemon} isLoser={leftLoser} />
-
-        {/* Center VS split cleanly across the 50% vertical seam */}
         <Box
           aria-label="versus"
           sx={{

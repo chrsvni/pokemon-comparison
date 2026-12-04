@@ -4,6 +4,7 @@ import { getPokemonTypeTheme } from '../../pokemon/typeColors';
 import { POKEMON_STAT_ORDER, type PokemonDetail, type PokemonStatName } from '../../pokemon/types';
 import type { ComparisonStatus } from '../comparisonSlice';
 import type { StatComparisonResult } from '../types';
+import Star from '@mui/icons-material/Star';
 import { formatPokemonName } from '../utils';
 
 interface StatsComparisonPanelProps {
@@ -31,23 +32,16 @@ const MAX_STAT_SCALE = 200;
 
 function WinnerStarIcon({ color }: { color: string }) {
   return (
-    <Box
-      component="svg"
-      viewBox="0 0 24 24"
-      aria-label="Stat winner"
+    <Star
+      titleAccess="Stat winner"
       sx={{
-        width: 18,
-        height: 18,
+        fontSize: 18,
+        color,
         flexShrink: 0,
         display: 'block',
         filter: 'drop-shadow(0 1px 4px rgba(4, 18, 32, 0.35))',
       }}
-    >
-      <path
-        d="M12 2.2l2.92 5.92 6.53.95-4.73 4.61 1.12 6.5L12 17.1l-5.84 3.08 1.12-6.5-4.73-4.61 6.53-.95L12 2.2z"
-        fill={color}
-      />
-    </Box>
+    />
   );
 }
 
