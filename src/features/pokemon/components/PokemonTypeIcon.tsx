@@ -30,15 +30,15 @@ const TYPE_ICONS: Record<string, SvgIconComponent> = {
   electric: Bolt,
   grass: Spa, // daun
   ice: AcUnit, // kristal salju
-  fighting: SportsMma, // sarung tinju (pengganti kepalan)
-  poison: Science, // labu kimia (MUI tidak punya ikon tengkorak)
+  fighting: SportsMma, // sarung tinju
+  poison: Science, // labu kimia
   ground: Terrain, // pegunungan
-  flying: FlutterDash, // burung (pengganti sayap)
+  flying: FlutterDash, // burung
   psychic: Visibility, // mata
   bug: PestControl, // serangga
   rock: Diamond, // bentuk bersudut
   ghost: TheaterComedy, // topeng
-  dragon: Cyclone, // pusaran (pengganti naga)
+  dragon: Cyclone, // pusaran
   dark: DarkMode, // bulan sabit
   steel: Settings, // roda gigi
   fairy: AutoAwesome, // kilauan bintang

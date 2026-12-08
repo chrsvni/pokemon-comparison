@@ -14,7 +14,7 @@ interface StatMetricIconProps {
 
 const STAT_ICONS: Record<PokemonStatName, SvgIconComponent> = {
   hp: Favorite, // hati
-  attack: SportsMma, // sarung tinju (pengganti pedang)
+  attack: SportsMma, // sarung tinju
   defense: Shield, // perisai
   'special-attack': AutoFixHigh, // tongkat sihir
   'special-defense': GppGood, // perisai + centang
