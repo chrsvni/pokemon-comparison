@@ -49,7 +49,7 @@ export function useCompareRunner() {
                 results.map((item) => [item.statName, item.rightValue]),
               ) as HistoryPokemonStats;
 
-              dispatch(finishComparison(summary));
+              dispatch(finishComparison(summary.outcome));
               dispatch(
                 addHistoryItem({
                   id:

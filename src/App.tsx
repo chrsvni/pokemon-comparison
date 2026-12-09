@@ -13,6 +13,7 @@ import { useCompareRunner } from './features/comparison/hooks/useCompareRunner';
 import { ComparisonHistory } from './features/history/components/ComparisonHistory';
 import { resetHistory } from './features/history/historySlice';
 import { usePokemonDetail, usePokemonList } from './features/pokemon/hooks';
+import { selectActiveStatIndex, selectScores } from './features/comparison/selectors';
 
 const ACTION_BUTTON_SX = {
   flex: { xs: 1, sm: '0 0 auto' },
@@ -41,16 +42,11 @@ const ACTION_BUTTON_SX = {
 
 function App() {
   const dispatch = useAppDispatch();
-  const {
-    leftPokemonName,
-    rightPokemonName,
-    status,
-    statResults,
-    activeStatIndex,
-    leftScore,
-    rightScore,
-    outcome,
-  } = useAppSelector((state) => state.comparison);
+  const { leftPokemonName, rightPokemonName, status, statResults, outcome } = useAppSelector(
+    (state) => state.comparison,
+  );
+  const { leftScore, rightScore } = useAppSelector(selectScores);
+  const activeStatIndex = useAppSelector(selectActiveStatIndex);
   const historyItems = useAppSelector((state) => state.history.items);
 
   const pokemonListQuery = usePokemonList();
