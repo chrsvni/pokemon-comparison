@@ -1,5 +1,7 @@
 import { createTheme } from '@mui/material/styles';
 
+export const FONT_HEADING = "'Montserrat', sans-serif";
+
 export const COLORS = {
   pageBg: '#072A46',
   panelBg: '#13628F',
@@ -46,19 +48,19 @@ export const theme = createTheme({
   typography: {
     fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
     h1: {
-      fontFamily: "'Montserrat', sans-serif",
+      fontFamily: FONT_HEADING,
       fontWeight: 900,
     },
     h2: {
-      fontFamily: "'Montserrat', sans-serif",
+      fontFamily: FONT_HEADING,
       fontWeight: 900,
     },
     h3: {
-      fontFamily: "'Montserrat', sans-serif",
+      fontFamily: FONT_HEADING,
       fontWeight: 800,
     },
     button: {
-      fontFamily: "'Montserrat', sans-serif",
+      fontFamily: FONT_HEADING,
       fontWeight: 800,
       textTransform: 'uppercase',
     },

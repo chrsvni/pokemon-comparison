@@ -1,5 +1,5 @@
 import { Box, ButtonBase, Typography } from '@mui/material';
-import { COLORS } from '../../../app/theme';
+import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { PokemonAutocomplete } from '../../pokemon/components/PokemonAutocomplete';
 import {
   POKEMON_STAT_ORDER,
@@ -189,7 +189,7 @@ function CenterResultScoreboard({
       <Typography
         component="span"
         sx={{
-          fontFamily: "'Montserrat', sans-serif",
+          fontFamily: FONT_HEADING,
           fontWeight: 900,
           fontSize: { xs: '1.45rem', sm: '1.75rem', md: '2rem' },
           lineHeight: 1,
@@ -205,7 +205,7 @@ function CenterResultScoreboard({
         component="span"
         title={centerLabel}
         sx={{
-          fontFamily: "'Montserrat', sans-serif",
+          fontFamily: FONT_HEADING,
           fontWeight: 900,
           fontSize: { xs: '0.92rem', sm: '1.12rem', md: '1.25rem' },
           lineHeight: 1.1,
@@ -225,7 +225,7 @@ function CenterResultScoreboard({
       <Typography
         component="span"
         sx={{
-          fontFamily: "'Montserrat', sans-serif",
+          fontFamily: FONT_HEADING,
           fontWeight: 900,
           fontSize: { xs: '1.45rem', sm: '1.75rem', md: '2rem' },
           lineHeight: 1,

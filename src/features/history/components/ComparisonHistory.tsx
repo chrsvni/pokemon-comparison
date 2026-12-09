@@ -1,6 +1,6 @@
 import { Box, Divider, Stack, Typography } from '@mui/material';
 import pokeballImg from '../../../assets/pokeball.png';
-import { COLORS } from '../../../app/theme';
+import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { formatPokemonName } from '../../comparison/utils';
 import { POKEMON_STAT_ORDER, type PokemonStatName } from '../../pokemon/types';
 import type { ComparisonHistoryItem, HistoryPokemonStats } from '../types';
@@ -270,7 +270,7 @@ function HistoryMatchCard({ item }: { item: ComparisonHistoryItem }) {
           <Typography
             component="span"
             sx={{
-              fontFamily: "'Montserrat', sans-serif",
+              fontFamily: FONT_HEADING,
               fontWeight: 900,
               fontSize: { md: '1.35rem', lg: '1.55rem' },
               lineHeight: 1,
@@ -323,7 +323,7 @@ function HistoryMatchCard({ item }: { item: ComparisonHistoryItem }) {
             <Typography
               component="span"
               sx={{
-                fontFamily: "'Montserrat', sans-serif",
+                fontFamily: FONT_HEADING,
                 fontWeight: 900,
                 fontSize: '1.25rem',
                 lineHeight: 1,
@@ -406,7 +406,7 @@ export function ComparisonHistory({ items }: ComparisonHistoryProps) {
           <Typography
             component="p"
             sx={{
-              fontFamily: "'Montserrat', sans-serif",
+              fontFamily: FONT_HEADING,
               fontWeight: 900,
               fontSize: { xs: '1.75rem', sm: '2.5rem', md: '3.25rem' },
               lineHeight: 1.1,

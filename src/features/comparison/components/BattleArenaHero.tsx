@@ -1,6 +1,6 @@
 import { Box, CircularProgress, Stack, Typography } from '@mui/material';
 import pokeballImg from '../../../assets/pokeball.png';
-import { COLORS } from '../../../app/theme';
+import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { PokemonTypeIcon } from '../../pokemon/components/PokemonTypeIcon';
 import { getPokemonTypeTheme } from '../../pokemon/typeColors';
 import type { PokemonDetail } from '../../pokemon/types';
@@ -67,7 +67,7 @@ function FighterName({
         alignSelf: 'center',
         mr: side === 'left' ? { md: '6%' } : 0,
         ml: side === 'right' ? { md: '6%' } : 0,
-        fontFamily: "'Montserrat', sans-serif",
+        fontFamily: FONT_HEADING,
         fontWeight: 900,
         fontSize: { xs: '1.15rem', sm: '1.95rem', md: '2.75rem' },
         lineHeight: 1.08,
@@ -206,7 +206,7 @@ function FighterTypeBadges({
               <Typography
                 component="span"
                 sx={{
-                  fontFamily: "'Montserrat', sans-serif",
+                  fontFamily: FONT_HEADING,
                   fontWeight: 900,
                   fontSize: { xs: '0.74rem', sm: '0.96rem' },
                   letterSpacing: '0.03em',
@@ -351,7 +351,7 @@ export function BattleArenaHero({
           <Typography
             component="span"
             sx={{
-              fontFamily: "'Montserrat', sans-serif",
+              fontFamily: FONT_HEADING,
               fontWeight: 900,
               fontSize: { xs: '1.35rem', sm: '2.1rem', md: '2.75rem' },
               lineHeight: 1,
@@ -363,7 +363,7 @@ export function BattleArenaHero({
           <Typography
             component="span"
             sx={{
-              fontFamily: "'Montserrat', sans-serif",
+              fontFamily: FONT_HEADING,
               fontWeight: 900,
               fontSize: { xs: '1.35rem', sm: '2.1rem', md: '2.75rem' },
               lineHeight: 1,

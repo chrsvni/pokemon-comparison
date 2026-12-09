@@ -1,5 +1,5 @@
 import { Alert, Box, Skeleton, Stack, Typography } from '@mui/material';
-import { COLORS } from '../../../app/theme';
+import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { getPokemonTypeTheme } from '../../pokemon/typeColors';
 import { POKEMON_STAT_ORDER, type PokemonDetail, type PokemonStatName } from '../../pokemon/types';
 import type { ComparisonStatus } from '../comparisonSlice';
@@ -72,7 +72,7 @@ function PokemonStatColumn({
       <Typography
         sx={{
           display: { xs: 'block', md: 'none' },
-          fontFamily: "'Montserrat', sans-serif",
+          fontFamily: FONT_HEADING,
           fontWeight: 800,
           fontSize: '0.9rem',
           letterSpacing: '0.06em',

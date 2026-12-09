@@ -1,6 +1,6 @@
 import { Alert, Box, Button, Stack, Typography } from '@mui/material';
 import { useAppDispatch, useAppSelector } from './app/hooks';
-import { COLORS } from './app/theme';
+import { COLORS, FONT_HEADING } from './app/theme';
 import {
   resetSelection,
   selectLeftPokemon,
@@ -23,7 +23,7 @@ const ACTION_BUTTON_SX = {
   backgroundColor: COLORS.resetRed,
   border: `3px solid ${COLORS.resetRedBorder}`,
   color: COLORS.textPrimary,
-  fontFamily: "'Montserrat', sans-serif",
+  fontFamily: FONT_HEADING,
   fontWeight: 900,
   fontSize: { xs: '0.84rem', sm: '1.05rem', md: '1.15rem' },
   letterSpacing: '0.03em',
@@ -200,7 +200,7 @@ function App() {
                   order: { xs: 3, sm: 0 },
                   mt: { xs: 1, sm: 0 },
                   textAlign: 'center',
-                  fontFamily: "'Montserrat', sans-serif",
+                  fontFamily: FONT_HEADING,
                   fontWeight: 900,
                   fontSize: { xs: '1.75rem', sm: '2.1rem', md: '2.5rem' },
                   lineHeight: 1.1,

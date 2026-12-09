@@ -1,5 +1,5 @@
 import { Box, Button, Stack, Typography } from '@mui/material';
-import { COLORS } from '../../../app/theme';
+import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { getPokemonTypeTheme } from '../../pokemon/typeColors';
 import type { PokemonDetail } from '../../pokemon/types';
 import type { ComparisonStatus } from '../comparisonSlice';
@@ -87,7 +87,7 @@ export function BattleResultSection({
 
           <Typography
             sx={{
-              fontFamily: "'Montserrat', sans-serif",
+              fontFamily: FONT_HEADING,
               fontWeight: 900,
               fontSize: { xs: '1.5rem', sm: '1.9rem' },
               lineHeight: 1.1,
@@ -101,7 +101,7 @@ export function BattleResultSection({
 
           <Typography
             sx={{
-              fontFamily: "'Montserrat', sans-serif",
+              fontFamily: FONT_HEADING,
               fontWeight: 800,
               fontSize: '0.82rem',
               letterSpacing: '0.08em',
@@ -126,7 +126,7 @@ export function BattleResultSection({
           borderRadius: '9999px',
           backgroundColor: COLORS.resetRed,
           color: COLORS.textPrimary,
-          fontFamily: "'Montserrat', sans-serif",
+          fontFamily: FONT_HEADING,
           fontWeight: 900,
           fontSize: '1.05rem',
           letterSpacing: '0.04em',
