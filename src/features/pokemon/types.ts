@@ -21,6 +21,15 @@ export const POKEMON_STAT_ORDER = [
 
 export type PokemonStatName = (typeof POKEMON_STAT_ORDER)[number];
 
+export const STAT_LABELS: Record<PokemonStatName, string> = {
+  hp: 'HP',
+  attack: 'Attack',
+  defense: 'Defense',
+  'special-attack': 'Sp. Attack',
+  'special-defense': 'Sp. Defense',
+  speed: 'Speed',
+};
+
 export interface PokemonStatResponse {
   base_stat: number;
   effort: number;

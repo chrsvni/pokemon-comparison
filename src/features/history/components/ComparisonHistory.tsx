@@ -2,7 +2,7 @@ import { Box, Divider, Stack, Typography } from '@mui/material';
 import pokeballImg from '../../../assets/pokeball.png';
 import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { formatPokemonName } from '../../comparison/utils';
-import { POKEMON_STAT_ORDER, type PokemonStatName } from '../../pokemon/types';
+import { POKEMON_STAT_ORDER, STAT_LABELS } from '../../pokemon/types';
 import type { ComparisonHistoryItem, HistoryPokemonStats } from '../types';
 import { StatMetricIcon } from './StatMetricIcon';
 
@@ -15,15 +15,6 @@ interface HistoryCardTheme {
   innerBg: string;
   stripeBg: string;
 }
-
-const STAT_DISPLAY_LABELS: Record<PokemonStatName, string> = {
-  hp: 'HP',
-  attack: 'Attack',
-  defense: 'Defense',
-  'special-attack': 'Sp. Attack',
-  'special-defense': 'Sp. Defense',
-  speed: 'Speed',
-};
 
 const HISTORY_CARD_THEMES: Record<'shutoutWin' | 'standardWin' | 'draw', HistoryCardTheme> = {
   shutoutWin: {
@@ -168,7 +159,7 @@ function StatMetricsGroup({ stats, compact = false }: StatMetricsGroupProps) {
         return (
           <Box
             key={statName}
-            title={`${STAT_DISPLAY_LABELS[statName]}: ${formattedValue}`}
+            title={`${STAT_LABELS[statName]}: ${formattedValue}`}
             sx={{
               display: 'flex',
               flexDirection: 'column',

@@ -3,9 +3,9 @@ import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { PokemonAutocomplete } from '../../pokemon/components/PokemonAutocomplete';
 import {
   POKEMON_STAT_ORDER,
+  STAT_LABELS,
   type PokemonDetail,
   type PokemonListItem,
-  type PokemonStatName,
 } from '../../pokemon/types';
 import type { ComparisonStatus } from '../comparisonSlice';
 import type { ComparisonOutcome } from '../types';
@@ -29,15 +29,6 @@ interface ComparisonControlsProps {
   onSelectRight: (name: string | null) => void;
   onStartFight: () => void;
 }
-
-const STAT_SHORT_LABELS: Record<PokemonStatName, string> = {
-  hp: 'HP',
-  attack: 'ATTACK',
-  defense: 'DEFENSE',
-  'special-attack': 'SP. ATK',
-  'special-defense': 'SP. DEF',
-  speed: 'SPEED',
-};
 
 function PlayBattleButton({
   disabled,
@@ -159,7 +150,7 @@ function CenterResultScoreboard({
   if (status === 'comparing') {
     const activeStatName =
       activeStatIndex !== null ? POKEMON_STAT_ORDER[activeStatIndex] : undefined;
-    centerLabel = activeStatName ? STAT_SHORT_LABELS[activeStatName] : 'FIGHT';
+    centerLabel = activeStatName ? STAT_LABELS[activeStatName] : 'FIGHT';
   } else if (outcome === 'draw') {
     centerLabel = 'DRAW';
   } else if (outcome === 'left') {

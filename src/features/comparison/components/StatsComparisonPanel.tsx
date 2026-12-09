@@ -1,7 +1,12 @@
 import { Alert, Box, Skeleton, Stack, Typography } from '@mui/material';
 import { COLORS, FONT_HEADING } from '../../../app/theme';
 import { getPokemonTypeTheme } from '../../pokemon/typeColors';
-import { POKEMON_STAT_ORDER, type PokemonDetail, type PokemonStatName } from '../../pokemon/types';
+import {
+  POKEMON_STAT_ORDER,
+  STAT_LABELS,
+  type PokemonDetail,
+  type PokemonStatName,
+} from '../../pokemon/types';
 import type { ComparisonStatus } from '../comparisonSlice';
 import type { StatComparisonResult } from '../types';
 import Star from '@mui/icons-material/Star';
@@ -18,15 +23,6 @@ interface StatsComparisonPanelProps {
   statResults: StatComparisonResult[];
   activeStatIndex: number | null;
 }
-
-const STAT_LABELS: Record<PokemonStatName, string> = {
-  hp: 'Hp',
-  attack: 'Attack',
-  defense: 'Defense',
-  'special-attack': 'Sp. Attack',
-  'special-defense': 'Sp. Defense',
-  speed: 'Speed',
-};
 
 const MAX_STAT_SCALE = 200;
 
